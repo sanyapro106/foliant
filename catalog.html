@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Каталог книг | Інтернет-книгарня «Фоліант»</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <!-- Bootstrap 5.3.3 через CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <!-- Шрифти Google Fonts: Merriweather та Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&amp;family=Roboto:wght@400;500;700&amp;display=swap">
+
+    <!-- Власні стилі проєкту -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Лепявко О.О., ПІ-251 -->
+    <header class="sticky-top">
+        <nav class="navbar navbar-expand-lg bg-white border-bottom" aria-label="Головне меню">
+            <div class="container">
+                <a class="navbar-brand d-inline-flex align-items-center gap-2" href="index.html">
+                    <img src="img/logo.svg" alt="" width="28" height="28">
+                    <span>Фоліант</span>
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#menu"
+                        aria-controls="menu" aria-expanded="false"
+                        aria-label="Відкрити меню">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-3">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Головна</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="catalog.html">Каталог</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contacts.html">Доставка і контакти</a></li>
+                    </ul>
+
+                    <a href="contacts.html#order" data-cart-link class="btn btn-outline-primary rounded-pill position-relative ms-lg-4 mb-2 mb-lg-0" aria-label="Кошик, товарів у кошику: 0">
+                        Кошик
+                        <span data-cart-count class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-primary d-none">0</span>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Заголовок сторінки каталогу -->
+        <section class="page-banner py-5">
+            <div class="container">
+                <p class="hero-eyebrow text-primary text-uppercase small fw-medium mb-2">Асортимент книгарні</p>
+                <h1 class="display-5 fw-bold mb-2">Каталог паперових книг</h1>
+                <p class="lead text-body-secondary mb-0 col-lg-7">Художня література, світова й українська класика у якісних паперових виданнях.</p>
+            </div>
+        </section>
+
+        <!-- Пошук та перелік книг -->
+        <section id="catalog-list" class="container py-5">
+            <div class="row align-items-center justify-content-between g-3 mb-4">
+                <div class="col-12 col-md-7 col-lg-5">
+                    <label for="book-search" class="visually-hidden">Пошук книги за назвою або автором</label>
+                    <input type="search" id="book-search" class="form-control search-input" placeholder="Пошук за назвою або автором...">
+                </div>
+                <div class="col-12 col-md-auto">
+                    <h2 class="h6 text-body-secondary mb-0 fw-normal">Знайдено видань: <strong id="found-count">6</strong></h2>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4" data-book-item data-title="1984" data-author="Джордж Оруелл">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/book-1.jpg" class="card-img-top book-cover" alt="Обкладинка книги 1984, автор Джордж Оруелл" width="250" height="400">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h5 mb-1">1984</h3>
+                            <p class="book-author mb-2">Джордж Оруелл</p>
+                            <p class="card-text text-body-secondary">Антиутопічний роман Джорджа Оруелла, класика світової літератури про тоталітарний контроль.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto pt-2">
+                                <span class="price fs-5 fw-bold text-primary">350 грн</span>
+                                <button type="button" data-buy-btn class="btn btn-primary rounded-pill px-4">Купити</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-book-item data-title="Дюна" data-author="Френк Герберт">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/book-2.jpg" class="card-img-top book-cover" alt="Обкладинка книги Дюна, автор Френк Герберт" width="250" height="400">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h5 mb-1">Дюна</h3>
+                            <p class="book-author mb-2">Френк Герберт</p>
+                            <p class="card-text text-body-secondary">Науково-фантастичний роман Френка Герберта, перша книга культової космічної саги.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto pt-2">
+                                <span class="price fs-5 fw-bold text-primary">450 грн</span>
+                                <button type="button" data-buy-btn class="btn btn-primary rounded-pill px-4">Купити</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-book-item data-title="Кобзар" data-author="Тарас Шевченко">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/book-3.jpg" class="card-img-top book-cover" alt="Обкладинка книги Кобзар, автор Тарас Шевченко" width="250" height="400">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h5 mb-1">Кобзар</h3>
+                            <p class="book-author mb-2">Тарас Шевченко</p>
+                            <p class="card-text text-body-secondary">Збірка поетичних творів Тараса Шевченка у твердому подарунковому переплетенні.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto pt-2">
+                                <span class="price fs-5 fw-bold text-primary">500 грн</span>
+                                <button type="button" data-buy-btn class="btn btn-primary rounded-pill px-4">Купити</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-book-item data-title="Тигролови" data-author="Іван Багряний">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/book-4.svg" class="card-img-top book-cover" alt="Обкладинка книги Тигролови, автор Іван Багряний" width="250" height="400">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h5 mb-1">Тигролови</h3>
+                            <p class="book-author mb-2">Іван Багряний</p>
+                            <p class="card-text text-body-secondary">Пригодницький роман про незламність духу, втечу з ешелону та життя в далекосхідній тайзі.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto pt-2">
+                                <span class="price fs-5 fw-bold text-primary">320 грн</span>
+                                <button type="button" data-buy-btn class="btn btn-primary rounded-pill px-4">Купити</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-book-item data-title="Маленький принц" data-author="Антуан де Сент-Екзюпері">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/book-5.svg" class="card-img-top book-cover" alt="Обкладинка книги Маленький принц, автор Антуан де Сент-Екзюпері" width="250" height="400">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h5 mb-1">Маленький принц</h3>
+                            <p class="book-author mb-2">Антуан де Сент-Екзюпері</p>
+                            <p class="card-text text-body-secondary">Філософська казка-притча для дорослих і дітей про щиру дружбу, любов і відповідальність.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto pt-2">
+                                <span class="price fs-5 fw-bold text-primary">280 грн</span>
+                                <button type="button" data-buy-btn class="btn btn-primary rounded-pill px-4">Купити</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-book-item data-title="Лісова пісня" data-author="Леся Українка">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/book-6.svg" class="card-img-top book-cover" alt="Обкладинка книги Лісова пісня, автор Леся Українка" width="250" height="400">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h5 mb-1">Лісова пісня</h3>
+                            <p class="book-author mb-2">Леся Українка</p>
+                            <p class="card-text text-body-secondary">Драма-феєрія про кохання Мавки та Лукаша, визнана перлина української класичної драматургії.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto pt-2">
+                                <span class="price fs-5 fw-bold text-primary">300 грн</span>
+                                <button type="button" data-buy-btn class="btn btn-primary rounded-pill px-4">Купити</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <p id="catalog-empty" class="text-center text-body-secondary py-5 mb-0 d-none">
+                За вашим пошуковим запитом книг не знайдено. Спробуйте іншу назву або прізвище автора.
+            </p>
+        </section>
+    </main>
+
+    <footer class="site-footer bg-dark text-light pt-5 pb-3 mt-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-md-6">
+                    <p class="footer-logo h5 mb-3">Фоліант</p>
+                    <p class="footer-muted mb-0">Інтернет-книгарня паперових книг: новинки, класика та фахові видання з доставкою по всій Україні.</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h2 class="h5 mb-3">Навігація</h2>
+                    <ul class="list-unstyled mb-0 d-flex flex-column gap-1">
+                        <li><a class="link-light link-underline-opacity-0" href="index.html">Головна</a></li>
+                        <li><a class="link-light link-underline-opacity-0" href="catalog.html">Каталог книг</a></li>
+                        <li><a class="link-light link-underline-opacity-0" href="contacts.html">Доставка і контакти</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h2 class="h5 mb-3">Контакти</h2>
+                    <address class="footer-muted mb-0">
+                        <a class="link-light link-underline-opacity-0" href="tel:+380441234567">+38 (044) 123-45-67</a><br>
+                        <a class="link-light link-underline-opacity-0" href="mailto:info@foliant.ua">info@foliant.ua</a><br>
+                        м. Київ, вул. Книжкова, 1
+                    </address>
+                </div>
+            </div>
+            <p class="footer-muted small text-center border-top border-secondary pt-3 mt-4 mb-0">© 2026 Інтернет-книгарня «Фоліант»</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
