@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="400" viewBox="0 0 250 400">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2E4A3A"/>
+      <stop offset="1" stop-color="#14261C"/>
+    </linearGradient>
+  </defs>
+  <rect width="250" height="400" fill="url(#g)"/>
+  <rect x="14" y="14" width="222" height="372" fill="none" stroke="#D9B26A" stroke-width="2"/>
+  <text x="125" y="70" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#D9B26A">Іван Багряний</text>
+  <path d="M40 260 L85 190 L110 225 L140 170 L210 260 Z" fill="#1E3528" stroke="#D9B26A" stroke-width="1.5"/>
+  <circle cx="175" cy="135" r="18" fill="#D9B26A" opacity="0.85"/>
+  <text x="125" y="320" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#F4E9D2">ТИГРОЛОВИ</text>
+  <line x1="70" y1="338" x2="180" y2="338" stroke="#D9B26A" stroke-width="1.5"/>
+</svg>
