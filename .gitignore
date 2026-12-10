@@ -1,0 +1,29 @@
+# Службові теки редакторів коду та IDE
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln.docstates
+
+# Залежності та результати збирання
+node_modules/
+dist/
+
+# Секрети та змінні середовища
+.env
+.env.*
+*.pem
+*.key
+
+# Системні файли ОС та журнали
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+npm-debug.log*
+
+# Тимчасові файли й архіви
+*.tmp
+*.bak
+*.zip
