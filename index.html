@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Інтернет-книгарня «Фоліант» — паперові книги з доставкою</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <!-- Bootstrap 5.3.3 через CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <!-- Шрифти Google Fonts: Merriweather та Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&amp;family=Roboto:wght@400;500;700&amp;display=swap">
+
+    <!-- Власні стилі проєкту -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Лепявко О.О., ПІ-251 -->
+    <header class="sticky-top">
+        <nav class="navbar navbar-expand-lg bg-white border-bottom" aria-label="Головне меню">
+            <div class="container">
+                <a class="navbar-brand d-inline-flex align-items-center gap-2" href="index.html">
+                    <img src="img/logo.svg" alt="" width="28" height="28">
+                    <span>Фоліант</span>
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#menu"
+                        aria-controls="menu" aria-expanded="false"
+                        aria-label="Відкрити меню">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-3">
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Головна</a></li>
+                        <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contacts.html">Доставка і контакти</a></li>
+                    </ul>
+
+                    <a href="#order" data-cart-link class="btn btn-outline-primary rounded-pill position-relative ms-lg-4 mb-2 mb-lg-0" aria-label="Кошик, товарів у кошику: 0">
+                        Кошик
+                        <span data-cart-count class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-primary d-none">0</span>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Головний банер -->
+        <section id="hero" class="container py-5 my-lg-4">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-8">
+                    <p class="hero-eyebrow text-primary text-uppercase small fw-medium mb-2">Новинки сезону</p>
+                    <h1 class="hero-title display-4 fw-bold mb-3">Книги для навчання та відпочинку</h1>
+                    <p class="hero-text lead text-body-secondary mb-4">Обирайте перевірену світову й українську класику, сучасну прозу та фахові видання. Дбайливо пакуємо й відправляємо в день замовлення.</p>
+                    <div class="d-flex flex-wrap gap-3 hero-button">
+                        <a href="catalog.html" class="btn btn-primary btn-lg rounded-pill px-4">Перейти до каталогу</a>
+                        <a href="contacts.html" class="btn btn-outline-primary btn-lg rounded-pill px-4">Умови доставки</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Популярні видання -->
+        <section id="popular" class="container py-5">
+            <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-4">
+                <div>
+                    <h2 class="mb-1">Популярні видання</h2>
+                    <p class="text-body-secondary mb-0">Вибір читачів книгарні «Фоліант» цього місяця</p>
+                </div>
+                <a href="catalog.html" class="fw-medium">Усі 6 книг у каталозі &rarr;</a>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/book-1.jpg" class="card-img-top book-cover" alt="Обкладинка книги 1984, автор Джордж Оруелл" width="250" height="400">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h5 mb-1">1984</h3>
+                            <p class="book-author mb-2">Джордж Оруелл</p>
+                            <p class="card-text text-body-secondary">Антиутопічний роман Джорджа Оруелла, класика світової літератури про свободу думки.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto pt-2">
+                                <span class="price fs-5 fw-bold text-primary">350 грн</span>
+                                <button type="button" data-buy-btn class="btn btn-primary rounded-pill px-4">Купити</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/book-2.jpg" class="card-img-top book-cover" alt="Обкладинка книги Дюна, автор Френк Герберт" width="250" height="400">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h5 mb-1">Дюна</h3>
+                            <p class="book-author mb-2">Френк Герберт</p>
+                            <p class="card-text text-body-secondary">Науково-фантастичний роман Френка Герберта, перша книга культової епічної серії.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto pt-2">
+                                <span class="price fs-5 fw-bold text-primary">450 грн</span>
+                                <button type="button" data-buy-btn class="btn btn-primary rounded-pill px-4">Купити</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/book-3.jpg" class="card-img-top book-cover" alt="Обкладинка книги Кобзар, автор Тарас Шевченко" width="250" height="400">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h5 mb-1">Кобзар</h3>
+                            <p class="book-author mb-2">Тарас Шевченко</p>
+                            <p class="card-text text-body-secondary">Збірка поетичних творів Тараса Шевченка у класичному подарунковому виданні.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto pt-2">
+                                <span class="price fs-5 fw-bold text-primary">500 грн</span>
+                                <button type="button" data-buy-btn class="btn btn-primary rounded-pill px-4">Купити</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Умови доставки -->
+        <section id="delivery" class="container py-5">
+            <h2 class="mb-4">Швидка доставка по Україні</h2>
+            <div class="table-responsive">
+                <table class="table table-hover align-middle bg-white border mb-0">
+                    <thead>
+                        <tr>
+                            <th scope="col">Служба доставки</th>
+                            <th scope="col">Термін</th>
+                            <th scope="col">Вартість</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Нова Пошта (відділення або поштомат)</td>
+                            <td>1–2 дні</td>
+                            <td>від 70 грн</td>
+                        </tr>
+                        <tr>
+                            <td>Укрпошта Експрес</td>
+                            <td>3–5 днів</td>
+                            <td>від 40 грн</td>
+                        </tr>
+                        <tr>
+                            <td>Кур'єр по м. Київ</td>
+                            <td>День у день</td>
+                            <td>100 грн</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Форма швидкого замовлення -->
+        <section id="order" class="container py-5">
+            <h2 class="mb-4">Швидке оформлення замовлення</h2>
+            <form action="#" method="post" data-order-form class="row g-3 col-lg-8">
+                <div class="col-md-6">
+                    <label for="user-name" class="form-label fw-medium">Ваше ім'я</label>
+                    <input type="text" class="form-control" id="user-name" name="user_name" placeholder="Олександр" required>
+                </div>
+                <div class="col-md-6">
+                    <label for="user-phone" class="form-label fw-medium">Телефон</label>
+                    <input type="tel" class="form-control" id="user-phone" name="user_phone" placeholder="+380991234567" required>
+                </div>
+                <div class="col-12">
+                    <label for="delivery-method" class="form-label fw-medium">Спосіб отримання</label>
+                    <select class="form-select" id="delivery-method" name="delivery_method">
+                        <option value="nova-poshta">Нова Пошта</option>
+                        <option value="ukrposhta">Укрпошта</option>
+                        <option value="courier">Кур'єр</option>
+                        <option value="pickup">Самовивіз із книгарні</option>
+                    </select>
+                </div>
+                <div class="col-12">
+                    <label for="order-comment" class="form-label fw-medium">Коментар до замовлення</label>
+                    <textarea class="form-control" id="order-comment" name="order_comment" rows="3" placeholder="Вкажіть бажані книги або номер відділення..."></textarea>
+                </div>
+                <div class="col-12">
+                    <button type="submit" class="btn btn-primary rounded-pill px-4">Оформити замовлення</button>
+                </div>
+                <div class="col-12">
+                    <div data-form-status class="alert alert-success mb-0 d-none" role="status">
+                        Дякуємо! Ваше замовлення прийнято — менеджер зв'яжеться з вами найближчим часом.
+                    </div>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer id="contacts" class="site-footer bg-dark text-light pt-5 pb-3 mt-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-md-6">
+                    <p class="footer-logo h5 mb-3">Фоліант</p>
+                    <p class="footer-muted mb-0">Інтернет-книгарня паперових книг: новинки, класика та фахові видання з доставкою по всій Україні.</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h2 class="h5 mb-3">Навігація</h2>
+                    <ul class="list-unstyled mb-0 d-flex flex-column gap-1">
+                        <li><a class="link-light link-underline-opacity-0" href="index.html">Головна</a></li>
+                        <li><a class="link-light link-underline-opacity-0" href="catalog.html">Каталог книг</a></li>
+                        <li><a class="link-light link-underline-opacity-0" href="contacts.html">Доставка і контакти</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h2 class="h5 mb-3">Контакти</h2>
+                    <address class="footer-muted mb-0">
+                        <a class="link-light link-underline-opacity-0" href="tel:+380441234567">+38 (044) 123-45-67</a><br>
+                        <a class="link-light link-underline-opacity-0" href="mailto:info@foliant.ua">info@foliant.ua</a><br>
+                        м. Київ, вул. Книжкова, 1
+                    </address>
+                </div>
+            </div>
+            <p class="footer-muted small text-center border-top border-secondary pt-3 mt-4 mb-0">© 2026 Інтернет-книгарня «Фоліант»</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
